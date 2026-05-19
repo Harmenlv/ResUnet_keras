@@ -24,24 +24,37 @@ Key Features
 - One-stop pipeline for model training, validation, inference, visualization and result export
 
 ---
-Repository Structure
-.
-├── train.py                     # End-to-end model training pipeline
-├── test.py                      # Unified testing and quantitative evaluation
-├── predict.py                   # 3D volumetric segmentation inference
-├── predict_validation.py        # Validation set prediction & metric verification
-├── networks.py                  # Core residual attention U-Net implementation
-├── non_local.py                 # Non-local self-attention module
-├── unetmodel.py                 # 3D volumetric U-Net segmentation network
-├── model_unet.py                # Standard vanilla U-Net baseline
-├── model_unet1.py               # Lightweight optimized U-Net variant
-├── model_sresunet.py            # Structured residual enhanced U-Net
-├── model_spacha.py              # Spatial attention guided segmentation network
-├── model_ssh.py                 # Selective kernel + hybrid attention fusion architecture
-├── resunset2.py                 # Residual decoder refinement segmentation model
-├── show_different_color_segmentation.py  # Medical segmentation visualization tool
-└── README.md
+## Repository Structure
 
+```text
+.
+├── train.py
+├── test.py
+├── predict.py
+├── predict_validation.py
+│
+├── core/
+│   ├── networks.py
+│   ├── non_local.py
+│   ├── losses.py
+│   └── evaluation_metrics.py
+│
+├── models/
+│   ├── model_unet.py
+│   ├── model_unet1.py
+│   ├── model_sresunet.py
+│   ├── model_spacha.py
+│   ├── model_ssh.py
+│   ├── model_nonlocal.py
+│   ├── model_sk.py
+│   ├── model_soca.py
+│   └── resunset2.py
+│
+├── visualization/
+│   └── show_different_color_segmentation.py
+│
+└── README.md
+```
 
 ---
 Implemented Architectures
